@@ -1,0 +1,24 @@
+﻿  13sp.cpp
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(42,21): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(52,19): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(53,26): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(99,19): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(100,26): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(114,19): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(118,17): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(164,19): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(165,20): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(176,14): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(181,26): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(189,32): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(200,26): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(208,32): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(222,17): warning C4244: инициализация: преобразование "double" в "long", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(228,16): warning C4244: инициализация: преобразование "double" в "long", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(279,19): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(280,20): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(290,13): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(292,24): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(334,25): warning C4018: >=: несоответствие типов со знаком и без знака
+D:\Projects\Гариев\SP\13sp\13sp\13sp.cpp(412,38): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+  13sp.vcxproj -> D:\Projects\Гариев\SP\13sp\x64\Debug\13sp.exe
